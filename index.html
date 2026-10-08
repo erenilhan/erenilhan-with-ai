@@ -4,20 +4,57 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Eren İlhan — Developer &amp; systems generalist, Eskişehir</title>
-<meta name="description" content="Eren İlhan — developer and systems generalist based in Eskişehir, Türkiye. 15+ years of PHP, 10+ years of Laravel. Factory IT infrastructure, identity management, internal tooling, applied AI and freelance development.">
+<meta name="description" content="Eren İlhan — developer and systems generalist in Eskişehir, Türkiye. 15+ years of PHP, 10+ of Laravel. Factory IT, identity and access, shop-floor data, internal tools, and AI agents that open pull requests for a human to review.">
+<link rel="canonical" href="https://erenilhan.com/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Eren İlhan — Developer &amp; systems generalist">
+<meta property="og:description" content="Factory IT, identity and access, shop-floor data, internal tools and applied AI. Eskişehir, Türkiye.">
+<meta property="og:url" content="https://erenilhan.com/">
+<meta property="og:image" content="https://erenilhan.com/eren.jpg">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121110" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111'/%3E%3Ctext x='7' y='24' font-family='Georgia,serif' font-size='22' fill='%23fbfaf7'%3EE%3C/text%3E%3Ccircle cx='25' cy='22' r='2.4' fill='%23FF6600'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Eren İlhan",
+  "url": "https://erenilhan.com/",
+  "image": "https://erenilhan.com/eren.jpg",
+  "jobTitle": "Developer & systems generalist",
+  "worksFor": { "@type": "Organization", "name": "Rekor Kauçuk", "url": "https://rekor.com" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Eskişehir", "addressCountry": "TR" },
+  "knowsAbout": ["Laravel", "PHP", "Identity and access management", "Single sign-on", "Industrial data", "Retrieval-augmented generation", "AI agents", "Model Context Protocol"],
+  "sameAs": ["https://www.linkedin.com/in/eren-ilhan-5376764b/", "https://github.com/erenilhan"]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,700;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root {
     --ink: #111111;
     --ink-2: #2b2b2b;
-    --mute: #6b6b6b;
+    --mute: #5c5c5c;
     --rule: #d9d9d9;
     --paper: #fbfaf7;
     --paper-2: #f2f0ea;
     --accent: #FF6600;
     --measure: 64rem;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #ece9e2;
+      --ink-2: #d4d0c7;
+      --mute: #a8a49b;
+      --rule: #34322e;
+      --paper: #121110;
+      --paper-2: #1b1a18;
+      --accent: #FF7A26;
+      color-scheme: dark;
+    }
+    .portrait img { filter: grayscale(1) contrast(1.02) brightness(0.92); }
   }
   * { box-sizing: border-box; }
   html, body { margin: 0; padding: 0; }
@@ -37,6 +74,7 @@
   }
   a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--rule); transition: border-color .15s ease; }
   a:hover { border-bottom-color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-bottom-color: transparent; }
 
   /* Masthead */
   .masthead {
@@ -48,14 +86,11 @@
     justify-content: space-between;
     align-items: center;
     gap: 1rem;
-    font-family: "Inter", sans-serif;
     font-size: .72rem;
     letter-spacing: .14em;
     text-transform: uppercase;
     color: var(--ink-2);
   }
-  .masthead .mid { display: flex; align-items: center; gap: .6rem; }
-  .dot { width: 5px; height: 5px; background: var(--accent); border-radius: 50%; display: inline-block; }
   .masthead .right { color: var(--mute); }
 
   /* Hero */
@@ -68,7 +103,7 @@
   }
   .portrait {
     margin: 0;
-    width: 160px;
+    width: 200px;
     flex-shrink: 0;
   }
   .portrait img {
@@ -106,7 +141,7 @@
   h1 em {
     font-style: italic;
     font-weight: 400;
-    color: var(--ink-2);
+    color: var(--accent);
   }
   .lede {
     font-family: "Fraunces", Georgia, serif;
@@ -155,14 +190,24 @@
     color: var(--mute);
     padding-top: .25rem;
   }
+  .sec-kicker small {
+    display: block;
+    margin-top: .4rem;
+    font-family: "Fraunces", serif;
+    font-style: italic;
+    font-size: .85rem;
+    letter-spacing: 0;
+    text-transform: none;
+  }
 
-  /* About paragraph with drop cap */
-  .about p {
+  /* Prose sections */
+  .prose p {
     font-family: "Fraunces", Georgia, serif;
     font-size: 1.15rem;
     line-height: 1.65;
     margin: 0 0 1.1rem;
     color: var(--ink-2);
+    max-width: 42rem;
   }
   .about p:first-of-type::first-letter {
     font-family: "Fraunces", serif;
@@ -174,7 +219,37 @@
     color: var(--ink);
   }
 
-  /* Expertise list */
+  /* Desk: current work. Three lead items, then a compact two-column grid */
+  .desk { display: flex; flex-direction: column; }
+  .item { border-top: 1px solid var(--rule); padding: 1.1rem 0 1.25rem; }
+  .meta {
+    font-size: .64rem;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    color: var(--mute);
+    margin-bottom: .35rem;
+  }
+  .meta b { font-weight: 600; color: var(--ink); }
+  .item h3 {
+    font-family: "Fraunces", serif;
+    font-weight: 500;
+    font-size: 1.1rem;
+    line-height: 1.3;
+    margin: 0 0 .3rem;
+  }
+  .item p { margin: 0; font-size: .92rem; line-height: 1.55; color: var(--ink-2); }
+  .item.lead h3 { font-size: clamp(1.3rem, 2.4vw, 1.55rem); letter-spacing: -0.01em; margin-bottom: .5rem; }
+  .item.lead p { font-family: "Fraunces", Georgia, serif; font-size: 1.05rem; line-height: 1.6; max-width: 42rem; }
+  .desk-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 2rem;
+    border-top: 1px solid var(--ink);
+    margin-top: .75rem;
+  }
+  .desk-grid .item:nth-child(-n+2) { border-top: 0; }
+
+  /* Numbered list: principles */
   ul.work {
     list-style: none;
     margin: 0;
@@ -204,58 +279,33 @@
     color: var(--ink);
   }
   ul.work .d {
-    font-size: .92rem;
-    color: var(--mute);
-    line-height: 1.5;
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 1rem;
+    color: var(--ink-2);
+    line-height: 1.55;
+    max-width: 44rem;
   }
 
-  /* Projects list (variant of .work) */
-  ul.work.projects li { grid-template-columns: 5.25rem 1fr; }
-  ul.work.projects .code {
-    font-family: "Inter", sans-serif;
-    font-size: .68rem;
+  /* Stack: plain inline lists, no badges */
+  dl.stack { margin: 0; display: grid; grid-template-columns: 7rem 1fr; gap: .9rem 1.5rem; }
+  dl.stack dt {
+    font-size: .64rem;
     letter-spacing: .18em;
     text-transform: uppercase;
-    color: var(--ink);
-    border: 1px solid var(--ink);
-    padding: .22rem .45rem;
-    display: inline-block;
-    line-height: 1;
-  }
-
-  /* Stack */
-  .stack-label {
-    font-size: .68rem;
-    letter-spacing: .2em;
-    text-transform: uppercase;
     color: var(--mute);
-    margin: 1.4rem 0 .6rem;
+    padding-top: .35rem;
   }
-  .stack {
-    display: flex;
-    flex-wrap: wrap;
-    gap: .5rem .45rem;
+  dl.stack dd {
+    margin: 0;
+    font-family: "Fraunces", Georgia, serif;
+    font-style: italic;
+    font-size: 1.1rem;
+    line-height: 1.55;
+    color: var(--ink-2);
   }
-  .tag {
-    font-size: .78rem;
-    letter-spacing: .04em;
-    padding: .3rem .6rem;
-    border: 1px solid var(--ink);
-    color: var(--ink);
-    background: transparent;
-    border-radius: 0;
-  }
-  .tag.accent { border-color: var(--accent); color: var(--accent); }
 
   /* Off the clock */
-  .offclock p {
-    font-family: "Fraunces", Georgia, serif;
-    font-size: 1.05rem;
-    line-height: 1.65;
-    color: var(--ink-2);
-    margin: 0 0 .9rem;
-    max-width: 40rem;
-  }
+  .offclock p { font-size: 1.05rem; max-width: 40rem; margin-bottom: .9rem; }
 
   /* Contact */
   .contact {
@@ -277,12 +327,18 @@
   }
   .contact .label {
     display: block;
-    font-family: "Inter", sans-serif;
     font-size: .68rem;
     letter-spacing: .2em;
     text-transform: uppercase;
     color: var(--mute);
     margin-bottom: .25rem;
+  }
+  .contact-note {
+    font-family: "Fraunces", serif;
+    font-style: italic;
+    color: var(--mute);
+    margin: 0 0 1.5rem;
+    max-width: 40rem;
   }
 
   /* Footer */
@@ -303,18 +359,21 @@
 
   /* Responsive */
   @media (max-width: 720px) {
-    .wrap { padding: 1.25rem 1.1rem 2rem; }
+    .wrap { padding: 1.25rem 1rem 2rem; }
     .masthead { font-size: .62rem; flex-wrap: wrap; gap: .35rem; }
-    .masthead .mid { order: 3; width: 100%; justify-content: flex-start; }
+    .masthead .mid { order: 3; width: 100%; }
     .sec-head, .sec-body { grid-template-columns: 1fr; gap: .6rem; }
     .sec-body .sec-kicker { padding-top: 0; margin-bottom: .25rem; }
+    .sec-kicker small { display: inline; margin: 0 0 0 .5rem; }
     h1 { font-size: clamp(2.6rem, 12vw, 4rem); }
     .about p:first-of-type::first-letter { font-size: 3.4rem; }
     .hero-grid { grid-template-columns: 1fr; gap: 1.25rem; }
     .portrait { width: 110px; order: -1; }
     .portrait figcaption { text-align: left; }
-    ul.work.projects li { grid-template-columns: 1fr; }
-    ul.work.projects .code { margin-bottom: .35rem; }
+    .desk-grid { grid-template-columns: 1fr; }
+    .desk-grid .item:nth-child(2) { border-top: 1px solid var(--rule); }
+    dl.stack { grid-template-columns: 1fr; gap: .2rem; }
+    dl.stack dd { margin-bottom: .7rem; }
     footer { flex-direction: column; align-items: flex-start; }
   }
 
@@ -326,8 +385,8 @@
 
   <header class="masthead">
     <div class="left">Eren İlhan</div>
-    <div class="mid"><span class="dot"></span> Eskişehir · Türkiye</div>
-    <div class="right">Est. 2010</div>
+    <div class="mid">Eskişehir · Türkiye</div>
+    <div class="right">Edition of <time datetime="2026-10">October 2026</time></div>
   </header>
 
   <section class="hero">
@@ -336,21 +395,20 @@
         <div class="eyebrow">Developer &nbsp;·&nbsp; Systems generalist</div>
         <h1>Eren İlhan<em>.</em></h1>
         <p class="lede">
-          For over fifteen years in PHP and more than a decade in Laravel, I've worked on
-          production systems, internal tooling and small but stubborn problems. These days
-          every project has an AI layer woven through it &mdash; RAG systems, n8n automations,
-          Supabase, and a few models of our own. Full-time at <a href="https://rekor.com" rel="noopener" target="_blank">Rekor Kauçuk</a> in Eskişehir;
-          freelance on the side.
+          Fifteen years of PHP, a decade of Laravel, and most of it spent on systems
+          nobody notices when they work. Full-time at <a href="https://rekor.com" rel="noopener" target="_blank">Rekor Kauçuk</a>,
+          a rubber manufacturer in Eskişehir, where I connect machines, people and software
+          &mdash; and, lately, AI agents that write the pull requests I review. Freelance on the side.
         </p>
       </div>
       <figure class="portrait">
-        <img src="eren.jpg" alt="Portrait of Eren İlhan" width="160" height="160">
+        <img src="eren.jpg" alt="Portrait of Eren İlhan" width="200" height="200">
         <figcaption>Eren İlhan, photographed in Eskişehir.</figcaption>
       </figure>
     </div>
   </section>
 
-  <section class="about">
+  <section class="about prose">
     <div class="sec-head">
       <div class="sec-num"><span>§</span> Section one</div>
       <h2 class="sec-title">In short.</h2>
@@ -359,85 +417,123 @@
       <div class="sec-kicker">About</div>
       <div>
         <p>
-          My days are spent keeping the IT infrastructure of <a href="https://rekor.com" rel="noopener" target="_blank">Rekor Kauçuk</a>, a rubber
-          manufacturing plant, alive &mdash; sorting out identity and access for the people who
-          work there, and writing the internal web applications that make life a little easier
-          for the production and shipping teams.
+          My days are spent keeping the IT of a rubber manufacturing plant alive &mdash;
+          servers and networks, identity and access for everyone who works there, and the
+          internal web applications that production, purchasing, quality and HR rely on.
+          There are a little over forty systems in that inventory, from the ERP to the
+          camera software, and most of them now sign in through one door.
         </p>
         <p>
-          Over the years that work has taken the shape of identity and access systems,
-          supplier and compliance document tracking, quality documentation with
-          retrieval-augmented chat, EDI order pipelines, workflow engines for internal
-          data, occupational safety reporting, and mobile-first tools for field
-          operations.
+          Over the last year the work moved closer to the machines. Signals from PLCs on
+          the mixing and pressing lines now arrive as structured data: who is on shift,
+          which work order is running, why a line stopped, what an hour of production
+          actually cost. It is unglamorous plumbing, and it is the part I enjoy most.
         </p>
         <p>
-          Most of the appeal of it is that it's invisible: when it runs correctly,
-          no one notices. But when a signal from a machine lands in the ERP, or when
-          someone on the factory floor signs into every tool with a single password,
-          there is a fair amount of quiet engineering behind it. In my own hours I write
-          code for freelance clients and small projects with the same mindset &mdash; plain,
-          maintainable, no theatrics.
-        </p>
-        <p>
-          Over the last couple of years that practice has quietly absorbed a new layer:
-          we now build AI into every project. Some of it is off-the-shelf &mdash; calls to
-          OpenAI or Anthropic, vector stores for retrieval. Some of it is ours: small
-          models we train and host on our own hardware for the tasks where a public API
-          is either too expensive, too slow, or simply not allowed to see the data.
+          AI runs through all of it. Some is off the shelf &mdash; OpenAI and Anthropic
+          models, retrieval over our own documents, n8n workflows that stitch systems together. Some is ours, hosted on our own hardware
+          where a public API is too slow, too expensive or not allowed to see the data.
+          And some of it now does real engineering work: agents read a request, study the
+          repository, propose a plan, and open a pull request. A person still decides what
+          gets merged.
         </p>
       </div>
     </div>
   </section>
 
-  <section class="work-sec">
+  <section class="desk-sec">
     <div class="sec-head">
       <div class="sec-num"><span>§</span> Section two</div>
-      <h2 class="sec-title">What I do.</h2>
+      <h2 class="sec-title">On the desk.</h2>
     </div>
     <div class="sec-body">
-      <div class="sec-kicker">Focus</div>
+      <div class="sec-kicker">Now<small>As of October 2026</small></div>
+      <div class="desk">
+        <article class="item lead">
+          <div class="meta"><b>Pilot line running</b> · Shop floor</div>
+          <h3>Production data, from PLC to cost</h3>
+          <p>Siemens PLC signals over S7 and MQTT into a unified namespace: automatic work orders, operator check-in, downtime reasons approved by shift leads, OEE, energy metering, and a cost figure per work order built from material, labour and power. ERP data reaches it through versioned APIs, never the database.</p>
+        </article>
+        <article class="item lead">
+          <div class="meta"><b>Live</b> · Identity</div>
+          <h3>Identity governance for the whole plant</h3>
+          <p>Single sign-on over OIDC and SAML, layered group and personal permissions, access requests with four-eyes approval, and onboarding that opens the Microsoft 365 account, assigns licences and groups, and wires up each application on a schedule HR sets.</p>
+        </article>
+        <article class="item lead">
+          <div class="meta"><b>Live</b> · Agents</div>
+          <h3>From a manager&rsquo;s question to a pull request</h3>
+          <p>Managers ask their own assistant &mdash; on the desktop or in a chat app &mdash; through an MCP server on our dealer portal. Read-only tools answer questions; change requests become GitHub issues that a coding agent researches, plans, and, once approved, turns into a pull request. My part is the review.</p>
+        </article>
+        <div class="desk-grid">
+          <article class="item">
+            <div class="meta"><b>Live</b> · Safety</div>
+            <h3>Chemical safety data sheets with retrieval chat</h3>
+            <p>Several hundred sheets synced from the document system, versioned, and searchable by the names people use on the floor &mdash; on desktops and on a kiosk in the raw-material store.</p>
+          </article>
+          <article class="item">
+            <div class="meta"><b>Rolling out</b> · Internal tools</div>
+            <h3>One feedback widget for twenty-odd apps</h3>
+            <p>A single script tag adds a feedback button with screenshots and a signed user identity. Reports land in one panel and can go straight to GitHub.</p>
+          </article>
+          <article class="item">
+            <div class="meta"><b>Live</b> · Purchasing</div>
+            <h3>Commodity prices next to ERP prices</h3>
+            <p>Daily raw-material market prices back to 2018, collected automatically and set beside what we actually paid &mdash; for next year&rsquo;s budget and honest hindsight.</p>
+          </article>
+          <article class="item">
+            <div class="meta"><b>Public</b> · Open source</div>
+            <h3><a href="https://github.com/erenilhan/claude-explain" rel="noopener" target="_blank">claude-explain</a></h3>
+            <p>A Claude Code plugin that explains a codebase as an HTML page or a diagram. Every claim is cited to a file and line, so a wrong one has nowhere to hide.</p>
+          </article>
+          <article class="item">
+            <div class="meta"><b>In progress</b> · Side project</div>
+            <h3>Meeting minutes, transcribed locally</h3>
+            <p>Record a meeting in the browser or let a bot join the call; transcription and speaker separation run on our own machine, and a short summary with action items comes out the other end.</p>
+          </article>
+          <article class="item">
+            <div class="meta"><b>Ongoing</b> · Freelance</div>
+            <h3>Multi-tenant SaaS and small-business sites</h3>
+            <p>Event and guest management for luxury fashion teams &mdash; itineraries, fittings, budgets, and checks that flag a missing hotel night. Plus Laravel SaaS work and fast sites with proper local SEO.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="method-sec">
+    <div class="sec-head">
+      <div class="sec-num"><span>§</span> Section three</div>
+      <h2 class="sec-title">How I work.</h2>
+    </div>
+    <div class="sec-body">
+      <div class="sec-kicker">Method</div>
       <ul class="work">
         <li>
-          <div class="idx">01</div>
+          <div class="idx">i.</div>
           <div class="row">
-            <div class="t">Applied AI &mdash; RAG &amp; self-hosted models</div>
-            <div class="d">Retrieval-augmented chat over internal documents, vector search with pgvector and Pinecone, OpenAI and Anthropic in production &mdash; and smaller models we train and host ourselves when a public API isn't a fit.</div>
+            <div class="t">Tests first.</div>
+            <div class="d">Write the failing test, then the code. It matters more, not less, when an agent writes half the code.</div>
           </div>
         </li>
         <li>
-          <div class="idx">02</div>
+          <div class="idx">ii.</div>
           <div class="row">
-            <div class="t">Automation workflows with n8n</div>
-            <div class="d">Business logic stitched across systems: triggers, approvals, notifications and scheduled jobs, all orchestrated so no one has to babysit them.</div>
+            <div class="t">Agents propose, people merge.</div>
+            <div class="d">Coding agents work in branches and pull requests. Nothing reaches production without a human review.</div>
           </div>
         </li>
         <li>
-          <div class="idx">03</div>
+          <div class="idx">iii.</div>
           <div class="row">
-            <div class="t">Identity &amp; access management &mdash; SSO / IdP</div>
-            <div class="d">Single sign-on, centralized user management, group-based entitlements and applications wired to a proper identity provider.</div>
+            <div class="t">Give AI the narrowest door.</div>
+            <div class="d">Read-only tools by default, APIs instead of databases, and no single agent that holds private data, reads untrusted text and can send messages out.</div>
           </div>
         </li>
         <li>
-          <div class="idx">04</div>
+          <div class="idx">iv.</div>
           <div class="row">
-            <div class="t">Internal web apps for production &amp; shipping</div>
-            <div class="d">Fast, durable internal tools that the floor team actually uses every day.</div>
-          </div>
-        </li>
-        <li>
-          <div class="idx">05</div>
-          <div class="row">
-            <div class="t">ERP integrations &amp; machine data</div>
-            <div class="d">Clean data flow between systems, and turning signals from PLCs and machines on the shop floor into metrics a human can read and act on.</div>
-          </div>
-        </li>
-        <li>
-          <div class="idx">06</div>
-          <div class="row">
-            <div class="t">Factory IT infrastructure &amp; networking</div>
-            <div class="d">Servers, network segmentation, backups, and the quiet side of daily operations.</div>
+            <div class="t">Write it down.</div>
+            <div class="d">Meetings are transcribed, sessions are summarised, decisions go into a plain-text second brain. Next month&rsquo;s me should not have to rediscover anything.</div>
           </div>
         </li>
       </ul>
@@ -446,52 +542,39 @@
 
   <section class="stack-sec">
     <div class="sec-head">
-      <div class="sec-num"><span>§</span> Section three</div>
+      <div class="sec-num"><span>§</span> Section four</div>
       <h2 class="sec-title">Tools.</h2>
     </div>
     <div class="sec-body">
       <div class="sec-kicker">Stack</div>
-      <div class="stack">
-        <span class="tag accent">Laravel</span>
-        <span class="tag">PHP</span>
-        <span class="tag">Filament</span>
-        <span class="tag">MySQL</span>
-        <span class="tag">Python</span>
-        <span class="tag">Docker</span>
-        <span class="tag">Coolify</span>
-        <span class="tag">Cloudflare</span>
-        <span class="tag">Authentik</span>
-      </div>
-      <div class="stack-label">AI &amp; automation</div>
-      <div class="stack">
-        <span class="tag accent">OpenAI</span>
-        <span class="tag accent">Anthropic</span>
-        <span class="tag">Pinecone</span>
-        <span class="tag">pgvector</span>
-        <span class="tag">Supabase</span>
-        <span class="tag">n8n</span>
-        <span class="tag">Ollama</span>
-        <span class="tag">LangChain</span>
-      </div>
+      <dl class="stack">
+        <dt>Web &amp; infra</dt>
+        <dd>Laravel, PHP, Filament, Livewire, MySQL, PostgreSQL, Python, FastAPI, Docker, Coolify, Cloudflare, Authentik, Microsoft&nbsp;365.</dd>
+        <dt>Shop floor</dt>
+        <dd>Siemens S7, OPC UA, MQTT, Grafana.</dd>
+        <dt>AI &amp; automation</dt>
+        <dd>Anthropic, OpenAI, Claude Code, MCP, OpenRouter, pgvector, Pinecone, Supabase, n8n, Ollama, Whisper.</dd>
+      </dl>
     </div>
   </section>
 
-  <section class="offclock">
+  <section class="offclock prose">
     <div class="sec-head">
-      <div class="sec-num"><span>§</span> Section four</div>
+      <div class="sec-num"><span>§</span> Section five</div>
       <h2 class="sec-title">Off the clock.</h2>
     </div>
     <div class="sec-body">
       <div class="sec-kicker">Personal</div>
       <div>
         <p>
-          CrossFit on Mondays, Wednesdays and Fridays. The one discipline I track
-          consistently, and the only clear counter I keep outside of code.
+          CrossFit three days a week, and since this summer two days of running on top.
+          The current target is a 10&nbsp;km under an hour; the watch data flows into the
+          same notes as everything else.
         </p>
         <p>
-          A small 3D printing corner at home — practical parts, the occasional prototype.
-          The rest of the time goes to long-horizon ETF investing, with no interest in
-          beating the market.
+          A small 3D printing corner at home that has turned into a modest side studio &mdash;
+          practical parts, flexible prints, the occasional prototype. The rest goes to
+          long-horizon ETF investing, with no interest in beating the market.
         </p>
       </div>
     </div>
@@ -499,27 +582,30 @@
 
   <section class="contact-sec">
     <div class="sec-head">
-      <div class="sec-num"><span>§</span> Section five</div>
+      <div class="sec-num"><span>§</span> Section six</div>
       <h2 class="sec-title">Get in touch.</h2>
     </div>
     <div class="sec-body">
       <div class="sec-kicker">Say hello</div>
-      <div class="contact">
-        <div>
-          <span class="label">Personal</span>
-          <a href="mailto:erenilhan1@gmail.com">erenilhan1<span class="at">(at)</span>gmail.com</a>
-        </div>
-        <div>
-          <span class="label">Work</span>
-          <a href="mailto:eilhan@rekor.com">eilhan<span class="at">(at)</span>rekor.com</a>
-        </div>
-        <div>
-          <span class="label">LinkedIn</span>
-          <a href="https://www.linkedin.com/in/eren-ilhan-5376764b/" rel="me noopener" target="_blank">linkedin.com/in/eren-ilhan</a>
-        </div>
-        <div>
-          <span class="label">GitHub</span>
-          <a href="https://github.com/erenilhan" rel="me noopener" target="_blank">github.com/erenilhan</a>
+      <div>
+        <p class="contact-note">Open to freelance work on Laravel systems, internal tooling and practical AI integrations.</p>
+        <div class="contact">
+          <div>
+            <span class="label">Personal</span>
+            <a href="mailto:erenilhan1@gmail.com">erenilhan1<span class="at">(at)</span>gmail.com</a>
+          </div>
+          <div>
+            <span class="label">Work</span>
+            <a href="mailto:eilhan@rekor.com">eilhan<span class="at">(at)</span>rekor.com</a>
+          </div>
+          <div>
+            <span class="label">LinkedIn</span>
+            <a href="https://www.linkedin.com/in/eren-ilhan-5376764b/" rel="me noopener" target="_blank">linkedin.com/in/eren-ilhan</a>
+          </div>
+          <div>
+            <span class="label">GitHub</span>
+            <a href="https://github.com/erenilhan" rel="me noopener" target="_blank">github.com/erenilhan</a>
+          </div>
         </div>
       </div>
     </div>
